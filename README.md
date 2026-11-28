@@ -2,7 +2,7 @@
 
 Personal portfolio site for Ibrahim Saleh, Frontend Developer (Angular and ASP.NET Core). It shows featured projects, pulls live repositories from GitHub, and has an animated 3D hero section.
 
-Live site: https://portfolio-g-9195.vercel.app
+Live site: https://ibrahim-saleh.vercel.app
 
 ## Features
 
