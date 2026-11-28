@@ -1,26 +1,22 @@
-# Ibrahim Saleh | Portfolio
+# Portfolio
 
-Personal portfolio site for Ibrahim Saleh, Frontend Developer (Angular and ASP.NET Core). It shows featured projects, pulls live repositories from GitHub, and has an animated 3D hero section.
+This is my personal portfolio website. It shows who I am, the projects I built, and how to contact me.
 
 Live site: https://ibrahim-saleh.vercel.app
 
-## Features
+## What's in it
 
-- Animated 3D hero scene built with Three.js
-- Featured projects section with tech tags, live links and GitHub links
-- Live GitHub projects list loaded from the GitHub API
-- Custom cursor, scroll reveal animations and a responsive navbar
-- Contact section with links to GitHub, LinkedIn, Mostaql and Khamsat
-- Responsive layout for mobile, tablet and desktop
+- A 3D animated intro at the top, made with Three.js
+- My featured projects with links to the live version and the code
+- A list of my repos pulled from the GitHub API
+- A contact section with my links
+- It works on mobile and desktop
 
-## Tech Stack
+## Built with
 
-- TypeScript
-- Vite
-- Three.js
-- SCSS
+TypeScript, Vite, Three.js and SCSS.
 
-## Getting Started
+## Run it on your machine
 
 ```bash
 git clone https://github.com/IbrahimS369/Portfolio.git
@@ -29,25 +25,11 @@ npm install
 npm run dev
 ```
 
-Build for production:
+To make a production build run `npm run build`.
 
-```bash
-npm run build
-npm run preview
-```
+## Notes
 
-## Project Structure
-
-```
-src/
-  components/   hero, navbar, projects, contact, cursor, reveal
-  data/         profile details and the projects list
-  services/     GitHub API calls
-  styles/       SCSS files
-  three/        3D hero scene
-```
-
-To add or edit a project, change `src/data/projects.ts`.
+If you want to add a project, edit `src/data/projects.ts`.
 
 ## Contact
 
