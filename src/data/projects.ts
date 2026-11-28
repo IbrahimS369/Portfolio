@@ -1,15 +1,15 @@
 import type { Project } from '../types/project';
 
 /**
- * Featured, deployed projects — primary proof of work.
+ * Featured, deployed projects - primary proof of work.
  * Exactly in the specified order:
- * 01 — Nana Perfume (Shopify client project, live link only, no GitHub button)
- * 02 — SafeKeys
- * 03 — Fit Coach
- * 04 — Books Box
- * 05 — Angular E-Commerce
- * 06 — Weather Application
- * 07 — Bookmarker
+ * 01 - Nana Perfume (Shopify client project, live link only, no GitHub button)
+ * 02 - SafeKeys
+ * 03 - Fit Coach
+ * 04 - Books Box
+ * 05 - Angular E-Commerce
+ * 06 - Weather Application
+ * 07 - Bookmarker
  */
 export const projects: Project[] = [
   {

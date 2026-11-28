@@ -1,7 +1,7 @@
 import type { GitHubRepo } from '../types/project';
 
 const CACHE_KEY = 'gh-repos-v1';
-const CACHE_TTL = 1000 * 60 * 30; // 30 min — keeps us well under the 60 req/h unauthenticated limit
+const CACHE_TTL = 1000 * 60 * 30; // 30 min - keeps us well under the 60 req/h unauthenticated limit
 
 interface CacheEntry {
   at: number;
@@ -23,7 +23,7 @@ function writeCache(data: GitHubRepo[]): void {
   try {
     sessionStorage.setItem(CACHE_KEY, JSON.stringify({ at: Date.now(), data } satisfies CacheEntry));
   } catch {
-    /* storage may be unavailable (private mode) — ignore */
+    /* storage may be unavailable (private mode) - ignore */
   }
 }
 

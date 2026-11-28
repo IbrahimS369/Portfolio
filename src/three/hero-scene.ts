@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 
 /* -------------------------------------------------------------------------- */
-/*  Hero scene — an abstract "network globe":                                 */
+/*  Hero scene - an abstract "network globe":                                 */
 /*  • a Fibonacci-distributed node shell with nearest-neighbour connections   */
 /*  • a wireframe icosahedron core + counter-rotating octahedron              */
 /*  • two tilted orbit rings with travelling markers                          */
@@ -272,7 +272,7 @@ export class HeroScene {
       accents[i] = rand() < 0.11 ? 1 : 0;
     }
 
-    // k-nearest connections (O(n²) once at startup — n ≤ 190).
+    // k-nearest connections (O(n²) once at startup - n ≤ 190).
     const pairs = new Set<string>();
     const linePos: number[] = [];
     const lineSeed: number[] = [];

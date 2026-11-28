@@ -8,7 +8,7 @@ export interface Project {
   description: string;
   technologies: string[];
   liveUrl: string;
-  /** Leave empty ("") when the repository URL is unknown — the Source Code button is then hidden. */
+  /** Leave empty ("") when the repository URL is unknown - the Source Code button is then hidden. */
   githubUrl?: string;
   /** Optional real screenshot path, e.g. "/projects/weather.webp" (placed in /public/projects). */
   image?: string;

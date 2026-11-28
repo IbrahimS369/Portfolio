@@ -3,7 +3,7 @@ import type { PreviewKind, Project } from '../types/project';
 import { esc, hostOf, safeUrl } from '../utils/dom';
 
 /* ------------------------------------------------------------------ */
-/* Illustrative CSS previews — abstract wireframes, clearly labelled, */
+/* Illustrative CSS previews - abstract wireframes, clearly labelled, */
 /* never presented as screenshots.                                     */
 /* ------------------------------------------------------------------ */
 const rep = (n: number, html: string) => Array.from({ length: n }, () => html).join('');
