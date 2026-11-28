@@ -29,7 +29,7 @@ export const projects: Project[] = [
     title: 'SafeKeys',
     category: 'Web Application',
     description:
-      'A web-based utility focused on generating and managing secure, password-style credentials through a clean interactive interface.',
+      'A real estate listings website with a hero search, featured property cards showing price, location and size, plus pages for browsing properties, property details and contact.',
     technologies: ['React', 'TypeScript', 'React Router', 'Framer Motion', 'Tailwind CSS'],
     liveUrl: 'https://safe-keys.vercel.app/',
     githubUrl: 'https://github.com/IbrahimS369/safe-keys',
